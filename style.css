@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --Pale-Violet: hsl(276, 100%, 81%);
+  --Moderate-Violet: lab(44.32% 56.77 -56.32);
+  --Desaturated-Dark-Violet: hsl(271, 15%, 43%);
+  --Grayish-Blue: hsl(206, 6%, 79%);
+  --Very-Dark-Desaturated-Violet: hsl(271, 36%, 24%);
+  --Dark-Grayish-Violet: hsl(270, 7%, 64%);
+  --Light-Magenta: hsl(293, 100%, 63%);
+  --Light-Violet: hsl(264, 100%, 61%);
+  --White: hsl(0, 0%, 100%);
+  --Light-Grayish-Violet: hsl(270, 20%, 96%);
+  --Very-Dark-Desaturated-Violet: hsl(271, 36%, 24%);
+  --Very-Light-Magenta: hsl(289, 100%, 72%);
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: var(--White);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+}
+
+.contaner {
+  height: 80%;
+  width: 80%;
+  background-color: var(--Light-Grayish-Violet);
+  overflow: hidden;
+  position: fixed;
+
+}
+
+.one {
+  width: 30%;
+  height: 90%;
+  border-bottom-right-radius: 48%;
+  border-bottom-left-radius: 48%;
+  background-image: linear-gradient(hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+  position: relative;
+  right: 7%;
+}
+
+.tow {
+  width: 30%;
+  height: 90%;
+  border-top-right-radius: 48%;
+  border-top-left-radius: 48%;
+  background-image: linear-gradient(hsla(293, 100%, 63%, 0.078), hsla(264, 100%, 61%, 0.095));
+  position: relative;
+  left: 80%;
+  bottom: 80%;
+
+}
+
+.phone {
+  width: 22%;
+  height: 75%;
+  border-radius: 15px;
+  background-color: var(--Light-Grayish-Violet);
+  position: relative;
+  left: 20%;
+  bottom: 170%;
+  right: 7%;
+  border: 10px solid var(--White);
+
+}
+
+.phone .left {
+  color: var(--Moderate-Violet);
+  background: var(--Pale-Violet);
+  padding: 5px;
+  font-size: 10px;
+  border-radius: 10px;
+  margin: 10px;
+  width: 120px;
+}
+
+.phone .right {
+  color: black;
+  background: white;
+  width: auto;
+  padding: 5px;
+  font-size: 10px;
+  border-radius: 10px;
+  margin: 10px;
+
+  margin-left: 130px;
+}
+
+.phone .hour {
+  color: var(--White);
+  background-image: linear-gradient(to right, hsl(264, 100%, 61%), hsl(293, 100%, 63%));
+  font-size: 10p;
+  border-radius: 10px;
+  width: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  margin: 5px;
+
+}
+
+.image {
+  display: flex;
+  margin-right: 20px;
+  margin-left: 130px;
+
+}
+
+.image .img1 {
+  width: 3rem;
+  height: 2rem;
+  background-image: url(images/dog-image-1.jpg);
+  background-size: contain;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-left: 5px;
+
+}
+
+.image .img2 {
+  width: 3rem;
+  height: 2rem;
+  background-image: url(images/dog-image-2.jpg);
+  background-size: contain;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-left: 5px;
+
+}
+
+.image .img3 {
+  width: 3rem;
+  height: 2rem;
+  background-image: url(images/dog-image-3.jpg);
+  background-size: contain;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-left: 5px;
+}
+
+.phone .profile {
+  background-image: linear-gradient(to right, hsl(264, 100%, 61%), hsl(293, 100%, 63%));
+  width: 92%;
+  height: 10%;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 15% 30% 40% 15%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  position: relative;
+  align-items: center;
+  color: white;
+}
+
+.phone .profile .squre {
+  width: 50%;
+  height: 30%;
+  border-radius: 8px;
+  background-color: white;
+  position: absolute;
+  left: 70px;
+  bottom: 50px;
+}
+
+.phone .profile .icon1 {
+  position: absolute;
+  margin-left: 5px;
+
+}
+
+.phone .profile .image {
+  position: absolute;
+  right: 170px;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50px;
+  border: 3px solid white;
+  background-image: url(images/avatar.jpg);
+  background-size: contain;
+
+}
+
+.phone .profile .title {
+  position: absolute;
+  left: 80px;
+
+}
+
+.phone .profile .icon2 {
+  position: absolute;
+  left: 230px;
+
+}
+
+.message {
+  background-color: var(--White);
+  font-size: 10p;
+  border-radius: 10px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  margin: 5px;
+  color: var(--Grayish-Blue);
+}
+
+
+
+.text {
+  position: relative;
+  left: 50%;
+  bottom: 220%;
+  color: var(--Very-Dark-Desaturated-Violet);
+
+}
+
+.text p {
+  width: 30%;
+  color: var(--Dark-Grayish-Violet);
+  padding-top: 10px;
+}
+
+@media (max-width:900px) {
+
+  .contaner {
+    height: 100%;
+    width: 100%;
+
+
+
+
+    .one {
+      width: 60%;
+      height: 70%;
+      position: relative;
+      right: 7%;
+    }
+
+    .tow {
+      width: 50%;
+      position: relative;
+      top: 20px;
+    }
+
+
+    .phone {
+      width: 50%;
+      height: 65%;
+      border-radius: 15px;
+
+      position: relative;
+      left: 20%;
+      right: 7%;
+      position: absolute;
+      top: 70px;
+
+
+    }
+
+    .text {
+      position: relative;
+      left: 20%;
+      bottom: 80%;
+
+
+    }
+
+    .text p {
+      width: 80%;
+      text-align: center;
+      padding-top: 10px;
+    }
+
+    .phone .profile .image {
+
+      margin: 5px;
+
+
+    }
+  }
+}
+  @media (min-width:901px) and (max-width:1350px) {
+    .contaner {
+      background-color: blueviolet;
+    }
+
+  }
